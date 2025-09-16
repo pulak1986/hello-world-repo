@@ -1,0 +1,8 @@
+name: Hellow-World
+'on': push 
+jobs:
+  Hello-Job:
+        runs-on: ubuntu-latest
+        steps:
+          - name: Echo text
+            run: 'echo "Hello, world!"'
